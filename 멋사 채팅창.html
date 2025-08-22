@@ -1,0 +1,89 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css');
+
+:root {
+    --size: 40px;
+    --gap: 0.3em;
+    --text-size: 0.8em;
+    --text-color: #FFFFFF;
+    --text-spacing: 2px;
+    --text-height: 1em;
+    --nickname-size: 1em;
+    --nickname-gap: 0.1em;
+    --container-color: #FFFFFF;
+    --container-padding: 0.3em;
+    --container-roundness: 1em;
+    --chat-show-effect: fadeInUp;
+    --chat-show-duration: 0.6s;
+}
+
+@font-face {
+    font-family: 'Chzzk-CSS-Font';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/ONE-Mobile-Title.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+[class*='live_overlay_chatting'] {
+    padding: 3px !important;
+    font-family: 'Chzzk-CSS-Font', -apple-system, BlinkMacSystemFont, Apple SD Gothic Neo, Helvetica, Arial, NanumGothic, 나눔고딕, Malgun Gothic, 맑은 고딕, Dotum, 굴림, gulim, 새굴림, noto sans, 돋움, sans-serif !important;
+}
+
+div[class*='live_overlay_item'] {
+    margin: var(--gap) 0 !important;
+}
+
+div[class*='live_overlay_message'] {
+    max-width: 100% !important;
+    background: transparent !important;
+    animation: var(--chat-show-effect) !important;
+    animation-duration: var(--chat-show-duration) !important;
+}
+
+div[class*='live_chatting_message_wrapper'] {
+    font-size: var(--size) !important;
+    text-shadow: -1px -1px 0px #000000CC, -1px -0.5px 0px #000000CC, -1px 0px 0px #000000CC, -1px 0.5px 0px #000000CC, -1px 1px 0px #000000CC, -1px 1.5px 0px #000000CC,
+                 -0.5px -1px 0px #000000CC, -0.5px -0.5px 0px #000000CC, -0.5px 0px 0px #000000CC, -0.5px 0.5px 0px #000000CC, -0.5px 1px 0px #000000CC, -0.5px 1.5px 0px #000000CC,
+                 0px -1px 0px #000000CC, 0px -0.5px 0px #000000CC, 0px 0px 1px #000000CC, 0px 0.5px 1px #000000CC, 0px 1px 1px #000000CC, 0px 1.5px 1px #000000CC,
+                 0.5px -1px 0px #000000CC, 0.5px -0.5px 0px #000000CC, 0.5px 0px 1px #000000CC, 0.5px 0.5px 1px #000000CC, 0.5px 1px 1px #000000CC, 0.5px 1.5px 1px #000000CC,
+                 1px -1px 0px #000000CC, 1px -0.5px 0px #000000CC, 1px 0px 1px #000000CC, 1px 0.5px 1px #000000CC, 1px 1px 1px #000000CC, 1px 1.5px 1px #000000CC,
+                 1.5px -1px 0px #000000CC, 1.5px -0.5px 0px #000000CC, 1.5px 0px 1.5px #000000CC, 1.5px 0.5px 1.5px #000000CC, 1.5px 1px 1.5px #000000CC, 1.5px 1.5px 1.5px #000000CC !important;
+    line-height: var(--text-height) !important;
+    letter-spacing: var(--text-spacing) !important;
+    -webkit-font-smoothing: antialiased !important;
+    padding: 0 !important;
+}
+
+span[class*='live_chatting_username_container'] {
+    display: none !important;
+}
+
+span[class*='live_chatting_message_text'] {
+    font-size: var(--text-size) !important;
+    color: var(--text-color) !important;
+}
+
+span[class*='live_chatting_message_text'] > img,
+span[class*='live_chatting_message_text'] > svg {
+    margin: -0.2em 0 0 0 !important;
+    vertical-align: middle !important;
+    height: 1.6em !important;
+    width: auto !important;
+}
+
+span[class*='badge_container'] > img,
+span[class*='badge_container'] > svg {
+    height: 1em !important;
+    width: auto !important;
+}
+
+div[class*='live_overlay_item'] span[class*='badge_container'] > img,
+div[class*='live_overlay_item'] span[class*='badge_container'] > svg {
+  display: none !important;
+}
+
+span[class*='live_chatting_username_container'] {
+    display: inline !important;   
+    font-size: 0.8em !important;    
+    font-weight: bold !important; 
+    margin-right: 0.3em !important; 
+}
